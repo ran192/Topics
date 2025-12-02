@@ -1,8 +1,7 @@
-# FTIR Butadiene Leakage Classification Project
+FTIR Butadiene Leakage Classification Project
 
 # This project uses **PyCaret** to classify FTIR (Fourier Transform Infrared Spectroscopy) data into `Normal` or `Butadiene`, and analyzes the importance of each wavelength.
 ## 🔹 Project Features
-## 🔹 專案功能
 
 1. **Data Loading and Preparation**
    - Automatically load FTIR Excel files.
